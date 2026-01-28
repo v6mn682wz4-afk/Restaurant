@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TasteBite Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍽 TasteBite</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Delicious Food, Cozy Vibes</h1>
+    <p>Fresh ingredients • Best taste • Fast service</p>
+    <button>View Menu</button>
+</section>
+
+<section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+        <div class="item">
+            <h3>Pizza</h3>
+            <p>Cheesy & crispy</p>
+            <span>₹299</span>
+        </div>
+        <div class="item">
+            <h3>Burger</h3>
+            <p>Juicy & tasty</p>
+            <span>₹199</span>
+        </div>
+        <div class="item">
+            <h3>Pasta</h3>
+            <p>Creamy Italian</p>
+            <span>₹249</span>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        TasteBite is a family restaurant serving fresh and delicious meals.
+        We believe good food creates good memories.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 New Delhi, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉️ tastebite@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 TasteBite Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
